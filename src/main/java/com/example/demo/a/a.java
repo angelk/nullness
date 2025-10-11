@@ -1,11 +1,10 @@
 package com.example.demo.a;
 
-class a {
-    String test() {
-        return "";
-    }
+import org.jspecify.annotations.NonNull;
+import org.jspecify.annotations.Nullable;
 
-    String test2() {        
-        return null;
+class a {
+    @NonNull String test(@Nullable String name) {
+        return name.length() + " chars";
     }
 }
