@@ -1,3 +1,4 @@
 FROM openjdk:21-jdk-bookworm
-RUN ls /
+
+WORKDIR /app
 CMD tail -f /dev/null
