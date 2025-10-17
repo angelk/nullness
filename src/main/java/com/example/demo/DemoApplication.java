@@ -1,13 +1,25 @@
 package com.example.demo;
 
-import org.springframework.boot.SpringApplication;
-import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.jspecify.annotations.NonNull;
+import org.jspecify.annotations.Nullable;
 
-@SpringBootApplication
+@NonNull
 public class DemoApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(DemoApplication.class, args);
+		System.out.println("Runnign :)");
+	}
+
+	Object findByUsername(@Nullable String name) {
+		if (name == null) {
+			name = "test";
+		}
+
+		System.out.println(
+			"Username lenght" + name.length()
+		);
+
+		return null;
 	}
 
 }

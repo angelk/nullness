@@ -1,4 +1,4 @@
-FROM openjdk:26-jdk-bookworm
-RUN ls /
-RUN mkdir /adsadas
+FROM openjdk:21-jdk-bookworm
+
+WORKDIR /app
 CMD tail -f /dev/null
