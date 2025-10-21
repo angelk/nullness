@@ -7,7 +7,7 @@ import org.jspecify.annotations.Nullable;
 public class DemoApplication {
 
 	public static void main(String[] args) {
-		System.out.println("Runnign :)");
+		// stuff
 	}
 
 	Object findByUsername(@Nullable String name) {
@@ -16,7 +16,7 @@ public class DemoApplication {
 		}
 
 		System.out.println(
-			"Username lenght" + name.length()
+			"Username length" + name.length()
 		);
 
 		return null;
